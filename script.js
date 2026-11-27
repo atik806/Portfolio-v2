@@ -40,7 +40,8 @@ const FLAGSHIPS = [
         description: 'A cross-platform desktop workspace for running Claude, Codex, Copilot, Gemini and other coding agents side by side in real terminal panes. It shows at a glance which agent is working, idle or waiting for you.',
         points: [
             'Isolated git worktree per agent, plus a review & merge panel so parallel agents never collide',
-            'Plugins for GitHub, Jira, Linear, Google Drive and LinkedIn via MCP servers',
+            'Plugins for GitHub, Jira, Notion, Google Drive and more via MCP servers',
+            'AgentDeck Brain in-app AI assistant and AgentDeck CLI, its own terminal coding agent',
             'Local voice-to-text, routines, notes, layouts and a command palette',
             'Release pipeline for Windows, macOS & Linux with built-in auto-update'
         ],
@@ -157,6 +158,9 @@ const PROJECTS = [
     { repo: null, title: 'VibeFlow', category: 'web', tier: 1, pushed: '2026-10-02', lang: 'JavaScript', accent: 'cyan', icon: 'fa-wave-square', image: 'Image/projects/vibeflow.webp', live: 'https://vibeflow.tech',
         description: 'Software studio platform: request intake, client portal, real-time notifications, admin console and the AgentDeck download site.',
         tech: ['React', 'Vite', 'Supabase', 'Vercel'] },
+    { repo: null, title: 'Moto Hub', category: 'web', tier: 1, pushed: '2026-11-07', lang: 'TypeScript', accent: 'amber', icon: 'fa-motorcycle', live: 'https://motohub-bd.vercel.app',
+        description: 'Live store for a motorcycle parts & riding-gear shop: fit-my-bike filters, COD checkout, order tracking, bike-wash booking and a permissioned admin panel.',
+        tech: ['Next.js 16', 'Supabase', 'Zod', 'Vitest'] },
     { repo: 'back-bencher', title: 'Back Bencher', category: 'game', tier: 1, pushed: '2026-10-02', accent: 'rose', icon: 'fa-user-secret', image: 'Image/projects/back-bencher.webp', live: 'https://vibeflow.tech/explore/fun-projects/back-bencher',
         description: 'First-person comedy stealth game: cheat on five exams without getting caught. Unit-tested TypeScript engine and a custom renderer.',
         tech: ['Next.js', 'TypeScript', 'Zustand', 'Vitest'] },
