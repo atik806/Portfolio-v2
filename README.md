@@ -2,7 +2,7 @@
 
 A professional, fully responsive portfolio site for **Atik Shahriar**, Software Developer focused on full-stack web & AI solutions. Built with HTML, CSS, JavaScript, and a Python Flask backend.
 
-Live at: https://portfolio-v2-smoky-xi.vercel.app/
+Live at: https://atik-shahriar.vercel.app/
 
 ## ✨ Features
 
