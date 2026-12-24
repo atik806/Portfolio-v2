@@ -5,12 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Atik Shahriar &mdash; Full-Stack Software Engineer</title>
-    <meta name="description" content="Atik Shahriar is a full-stack software engineer in Dhaka building production web platforms, desktop developer tools, and mobile apps: AgentDeck, Dhaka Wholesale, SOFOL, PostPilot and more.">
+    <meta name="description" content="Atik Shahriar is a full-stack software engineer in Dhaka. Creator of AgentDeck, founder of VibeFlow, and builder of live stores including Dhaka Wholesale and Phool Ghor.">
     <meta name="author" content="Atik Shahriar">
-    <meta name="theme-color" content="#07070d">
+    <meta name="theme-color" content="#ffffff">
 
     <link rel="canonical" href="https://atik-shahriar.vercel.app/">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261225c">
     <link rel="apple-touch-icon" href="Image/image.png">
 
     <!-- Open Graph -->
@@ -54,449 +54,218 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261225c">
 </head>
 
 <body>
-    <a href="#main" class="skip-link">Skip to content</a>
-    <div class="scroll-progress" aria-hidden="true"></div>
-    <div class="cursor-glow" aria-hidden="true"></div>
+    <a href="#main" class="skip">Skip to content</a>
 
-    <!-- Navigation -->
-    <header class="navbar">
-        <nav class="container nav-inner" aria-label="Main navigation">
-            <a href="#hero" class="nav-brand" aria-label="Atik Shahriar, home">
-                <span class="brand-mark">AS</span>
-                <span class="brand-name">Atik Shahriar</span>
-            </a>
-            <ul class="nav-menu">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li class="nav-menu-cta"><a href="#contact" class="btn btn-primary btn-sm">Hire me</a></li>
-            </ul>
-            <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire me</a>
-            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
-        </nav>
+    <header class="top">
+        <div class="wrap">
+            <a href="#home" class="brand">Atik Shahriar</a>
+            <nav aria-label="Main">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="CV/Atik_Shahriar_CV.pdf" class="btn btn-main" download="Atik_Shahriar_CV.pdf">Download CV</a>
+        </div>
     </header>
-    <div class="nav-backdrop" aria-hidden="true"></div>
 
     <main id="main">
-        <!-- Hero -->
-        <section id="hero" class="hero">
-            <div class="hero-bg" aria-hidden="true">
-                <div class="aurora aurora-1"></div>
-                <div class="aurora aurora-2"></div>
-                <div class="aurora aurora-3"></div>
-                <div class="grid-overlay"></div>
-            </div>
-
-            <div class="container hero-inner">
-                <div class="hero-content">
-                    <span class="status-pill reveal"><span class="pulse-dot"></span> Available for freelance &amp; full-time roles</span>
-                    <h1 class="hero-title reveal">
-                        Hi, I'm Atik.<br>
-                        I build <span class="gradient-text">software<br class="br-desktop"> people actually use.</span>
-                    </h1>
-                    <p class="hero-role reveal">
-                        <span class="mono">&gt;</span> Full-stack engineer shipping
-                        <span class="typed" id="typed" aria-live="polite">production web platforms</span><span class="caret" aria-hidden="true"></span>
-                    </p>
-                    <p class="hero-bio reveal">
-                        I'm a CSE student at AIUB with products already in production: <strong>AgentDeck</strong>, a cross-platform desktop
-                        workspace for AI coding agents; two live e-commerce stores for clients of my studio, <strong>VibeFlow</strong>;
-                        and a fintech mobile app with an Express + Supabase backend.
-                    </p>
-                    <div class="hero-buttons reveal">
-                        <a href="#projects" class="btn btn-primary btn-lg">
-                            View my work <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="CV/Atik_Shahriar_CV.pdf" class="btn btn-ghost btn-lg" download="Atik_Shahriar_CV.pdf">
-                            <i class="fas fa-file-arrow-down"></i> Download CV
-                        </a>
+        <section id="home" class="hero">
+            <div class="wrap">
+                <div class="hero-copy">
+                    <h1>Atik Shahriar</h1>
+                    <p class="role">Full-stack software engineer</p>
+                    <p class="intro">I build web, desktop and AI products and look after them once they’re live. I created AgentDeck, a desktop workspace for AI coding agents, and I run VibeFlow, a studio that builds stores and web platforms for clients.</p>
+                    <div class="actions">
+                        <a href="#projects" class="btn btn-main">See my projects</a>
+                        <a href="#contact" class="btn btn-line">Contact me</a>
                     </div>
-                    <div class="hero-meta reveal">
-                        <div class="hero-socials">
-                            <a href="https://github.com/atik806" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                            <a href="https://www.linkedin.com/in/atik-shahriar-257666191/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="mailto:atikrj8@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                        </div>
-                        <span class="hero-location"><i class="fas fa-location-dot"></i> Dhaka, Bangladesh &middot; GMT+6</span>
-                    </div>
+                    <p class="open">Based in Dhaka, Bangladesh. Available for freelance and full-time roles.</p>
                 </div>
-
-                <div class="hero-visual reveal">
-                    <div class="portrait">
-                        <div class="portrait-border"></div>
-                        <img src="Image/profile.webp" alt="Portrait of Atik Shahriar" class="portrait-img" width="576" height="789" fetchpriority="high">
-                    </div>
-                    <div class="float-chip chip-1">
-                        <span class="chip-icon"><i class="fas fa-terminal"></i></span>
-                        <div><strong>AgentDeck</strong><small>Win &middot; macOS &middot; Linux</small></div>
-                    </div>
-                    <div class="float-chip chip-2">
-                        <span class="chip-icon chip-icon-green"><i class="fas fa-code-branch"></i></span>
-                        <div><strong><span data-live="repos">55</span>+ repos</strong><small>on GitHub</small></div>
-                    </div>
-                    <div class="float-chip chip-3">
-                        <span class="chip-icon chip-icon-pink"><i class="fas fa-rocket"></i></span>
-                        <div><strong>10+ live</strong><small>products shipped</small></div>
-                    </div>
+                <div class="portrait">
+                    <img src="Image/atik-cutout.webp" alt="Portrait of Atik Shahriar in a black suit, arms crossed" width="559" height="818" fetchpriority="high">
                 </div>
             </div>
-
-            <a href="#about" class="scroll-cue" aria-label="Scroll to About">
-                <span class="mouse"><span class="wheel"></span></span>
-            </a>
         </section>
 
-        <!-- Tech marquee -->
-        <div class="marquee" aria-label="Technologies I work with">
-            <div class="marquee-track">
-                <span><i class="fab fa-react"></i> React</span>
-                <span><i class="fas fa-n"></i> Next.js</span>
-                <span><i class="fas fa-code"></i> TypeScript</span>
-                <span><i class="fab fa-node-js"></i> Node.js</span>
-                <span><i class="fas fa-cat"></i> NestJS</span>
-                <span><i class="fas fa-bolt"></i> Supabase</span>
-                <span><i class="fas fa-database"></i> PostgreSQL</span>
-                <span><i class="fab fa-python"></i> Python</span>
-                <span><i class="fas fa-window-restore"></i> PySide6 / Qt</span>
-                <span><i class="fas fa-mobile-screen"></i> React Native</span>
-                <span><i class="fas fa-layer-group"></i> Expo</span>
-                <span><i class="fas fa-wind"></i> Tailwind CSS</span>
-                <span><i class="fas fa-fire"></i> Firebase</span>
-                <span><i class="fab fa-docker"></i> Docker</span>
-                <span><i class="fab fa-git-alt"></i> Git</span>
-                <span><i class="fas fa-play"></i> Vercel</span>
-            </div>
-        </div>
+        <section class="facts" aria-label="At a glance">
+            <dl class="wrap">
+                <div><dt>6</dt><dd>selected projects, all live</dd></div>
+                <div><dt>2</dt><dd>client stores taking orders</dd></div>
+                <div><dt>3</dt><dd>systems AgentDeck runs on: Windows, macOS, Linux</dd></div>
+                <div><dt>75+</dt><dd>public repositories on GitHub</dd></div>
+            </dl>
+        </section>
 
-        <!-- About -->
-        <section id="about" class="section about">
-            <div class="container">
-                <div class="section-header reveal">
-                    <span class="eyebrow">01 &mdash; About</span>
-                    <h2 class="section-title">Engineer by training, <span class="gradient-text">builder by habit.</span></h2>
+        <section id="about" class="band">
+            <div class="wrap split">
+                <div class="side">
+                    <h2>About</h2>
+                    <p class="big">I take products from an empty repository to production, then keep improving them after launch.</p>
+                    <p>I’m finishing a computer science degree at AIUB while running VibeFlow, where I lead the developers and speak with clients directly. Before that I built autonomous robots for national competitions, and I still enjoy hackathons.</p>
+                    <p>My current focus is AI tooling for developers: coding agents, assistants that work with company data, and small models that run on a person’s own computer.</p>
+                </div>
+                <dl class="rows">
+                    <div><dt>Online stores</dt><dd>Storefront, checkout, order tracking, and an admin panel the owner can run without a developer.</dd></div>
+                    <div><dt>Web platforms</dt><dd>Client portals, dashboards and booking systems with roles, permissions and live updates.</dd></div>
+                    <div><dt>AI features</dt><dd>Assistants that search your documents, use your tools and ask before they act.</dd></div>
+                    <div><dt>Apps</dt><dd>Desktop apps for Windows, macOS and Linux, and mobile apps with React Native.</dd></div>
+                    <div><dt>Languages</dt><dd>Bangla (native) and English (professional).</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section id="projects" class="band mist">
+            <div class="wrap">
+                <div class="head">
+                    <h2>Selected projects</h2>
+                    <p>The work that matters most. Every project here is live, so you can open it and try it.</p>
                 </div>
 
-                <div class="bento">
-                    <article class="bento-card bento-bio reveal">
-                        <p class="lead">
-                            I'm Atik, a full-stack software engineer from Dhaka. I take products from an empty repo to deployment,
-                            then keep improving them after launch.
-                        </p>
-                        <p>
-                            Most of my work is TypeScript: Next.js and React on the front end, NestJS, Express and Supabase/PostgreSQL
-                            behind them. I also build desktop software in Python and Qt (AgentDeck runs on Windows, macOS and Linux)
-                            and mobile apps with React Native and Expo.
-                        </p>
-                        <p>
-                            I started in competitive robotics building autonomous bots for national championships, and I still
-                            enjoy hackathons. Lately I've been working on AI developer tooling and making multi-agent coding workflows feel
-                            effortless.
-                        </p>
-                    </article>
-
-                    <article class="bento-card bento-stat reveal">
-                        <span class="stat-num" data-count="10">10+</span>
-                        <span class="stat-label">Live products</span>
-                    </article>
-                    <article class="bento-card bento-stat reveal">
-                        <span class="stat-num"><span data-live="repos">55</span>+</span>
-                        <span class="stat-label">Public repositories</span>
-                    </article>
-                    <article class="bento-card bento-stat reveal">
-                        <span class="stat-num">3</span>
-                        <span class="stat-label">Desktop OSes AgentDeck ships on</span>
-                    </article>
-                    <article class="bento-card bento-stat reveal">
-                        <span class="stat-num">5+</span>
-                        <span class="stat-label">Competitions &amp; hackathons</span>
-                    </article>
-
-                    <article class="bento-card bento-edu reveal">
-                        <span class="card-icon"><i class="fas fa-graduation-cap"></i></span>
+                <article class="lead ink">
+                    <div class="lead-copy">
                         <div>
-                            <h3>BSc in Computer Science &amp; Engineering</h3>
-                            <p>American International University-Bangladesh (AIUB)</p>
+                            <h3>AgentDeck</h3>
+                            <a href="https://vibeflow.tech/agentdeck" class="btn btn-light" target="_blank" rel="noopener noreferrer">Visit AgentDeck</a>
                         </div>
-                    </article>
-                    <article class="bento-card bento-focus reveal">
-                        <span class="card-icon card-icon-green"><i class="fas fa-bullseye"></i></span>
                         <div>
-                            <h3>Currently focused on</h3>
-                            <p>AI developer tooling, scalable SaaS back ends, and polished cross-platform apps.</p>
+                            <p>A desktop workspace that runs Claude Code, Codex, Copilot, Gemini and other coding agents side by side, and shows which one is working and which one needs you.</p>
+                            <ul>
+                                <li><b>Isolated work.</b> Each agent gets its own git worktree, with a review and merge panel.</li>
+                                <li><b>Brain and CLI.</b> A built-in AI assistant, and AgentDeck’s own terminal coding agent.</li>
+                                <li><b>Connected.</b> Works with GitHub, Jira, Notion, Google Drive and Kaggle, takes voice input, and can be controlled from a phone.</li>
+                                <li><b>VibeTwin, in private preview.</b> A model fine-tuned on how I work, running on the device, that suggests the next instruction.</li>
+                            </ul>
+                            <p class="tech">Python, PySide6 / Qt, Supabase, MCP, llama.cpp, React Native</p>
                         </div>
+                    </div>
+                    <figure><img src="Image/projects/agentdeck-app.webp" alt="AgentDeck window with several coding agents running side by side" width="1920" height="1080" loading="lazy"></figure>
+                </article>
+
+                <div class="pair">
+                    <article class="work">
+                        <div class="shot"><img src="Image/projects/dhaka-wholesale-home.webp" alt="Dhaka Wholesale storefront home page" width="1200" height="750" loading="lazy"></div>
+                        <p class="kind">Client store</p>
+                        <h3><a href="https://dhakawholesale.com" target="_blank" rel="noopener noreferrer">Dhaka Wholesale</a></h3>
+                        <p class="about">Storefront and admin platform for a wholesale business: catalogue, checkout, order tracking, reviews and live order updates for the owner.</p>
+                        <ul class="points"><li>Next.js storefront with a separate NestJS API</li><li>Input validation and rate limiting on the API</li><li>Moved the API to an always-on server after tracing high CPU use to cold starts</li></ul>
+                        <p class="tech">Next.js, NestJS, TypeScript, Supabase</p>
+                        <p class="visit" aria-hidden="true">Visit dhakawholesale.com</p>
+                    </article>
+                    <article class="work">
+                        <div class="shot"><img src="Image/projects/phool-ghor-home.webp" alt="Phool Ghor flower shop home page" width="1200" height="611" loading="lazy"></div>
+                        <p class="kind">Client store</p>
+                        <h3><a href="https://phoolghor.store" target="_blank" rel="noopener noreferrer">Phool Ghor</a></h3>
+                        <p class="about">Flower shop with same-day delivery slots, a four-step checkout, coupons and order tracking. New orders reach the team through a Telegram bot.</p>
+                        <ul class="points"><li>Admin panel for products, orders, offers and page content</li><li>Separate admin and staff accounts</li><li>Database security rules, input validation and rate limiting</li></ul>
+                        <p class="tech">Next.js, TypeScript, Firebase, Tailwind CSS</p>
+                        <p class="visit" aria-hidden="true">Visit phoolghor.store</p>
                     </article>
                 </div>
+                <div class="pair trio">
+                    <article class="work">
+                        <div class="shot"><img src="Image/projects/vibeflow-home.webp" alt="VibeFlow studio home page" width="1200" height="750" loading="lazy"></div>
+                        <p class="kind">My studio</p>
+                        <h3><a href="https://vibeflow.tech" target="_blank" rel="noopener noreferrer">VibeFlow</a></h3>
+                        <p class="about">Studio platform with client, developer, marketing and admin portals, plus Friday, its AI assistant.</p>
+                        <ul class="points"><li>Team roles, tasks, timesheets and file sharing</li><li>Subscription billing with bKash payments</li></ul>
+                        <p class="tech">React, Node.js, Supabase</p>
+                        <p class="visit" aria-hidden="true">Visit vibeflow.tech</p>
+                    </article>
+                    <article class="work">
+                        <div class="shot"><img src="Image/projects/dhaka-breathes.webp" alt="How Dhaka Breathes data story with an hourly air quality chart" width="1200" height="750" loading="lazy"></div>
+                        <p class="kind">Data story</p>
+                        <h3><a href="https://vibeflow.tech/explore/dhaka-air" target="_blank" rel="noopener noreferrer">How Dhaka Breathes</a></h3>
+                        <p class="about">The city’s air quality, traffic and heat, hour by hour, told with measured sensor data.</p>
+                        <ul class="points"><li>Found that a widely used air-quality model reads about 48% low for Dhaka</li></ul>
+                        <p class="tech">Next.js, TypeScript, D3</p>
+                        <p class="visit" aria-hidden="true">Read the story</p>
+                    </article>
+                    <article class="work">
+                        <div class="shot"><img src="Image/projects/back-bencher.webp" alt="Back Bencher game, first-person view of an exam hall" width="960" height="540" loading="lazy"></div>
+                        <p class="kind">Browser game</p>
+                        <h3><a href="https://vibeflow.tech/explore/fun-projects/back-bencher" target="_blank" rel="noopener noreferrer">Back Bencher</a></h3>
+                        <p class="about">A first-person comedy stealth game: get through five exams without being caught.</p>
+                        <ul class="points"><li>Custom renderer and a unit-tested game engine</li></ul>
+                        <p class="tech">Next.js, TypeScript, Zustand</p>
+                        <p class="visit" aria-hidden="true">Play in the browser</p>
+                    </article>
+                </div>
+
+                <p class="more">Want to read code? <a href="https://github.com/atik806" target="_blank" rel="noopener noreferrer">See my repositories on GitHub</a></p>
             </div>
         </section>
 
-        <!-- Projects -->
-        <section id="projects" class="section projects">
-            <div class="container">
-                <div class="section-header reveal">
-                    <span class="eyebrow">02 &mdash; Work</span>
-                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
-                    <p class="section-sub">Flagship products first, then every project from my GitHub. Live stars and update times come from the GitHub API.</p>
+        <section id="skills" class="band">
+            <div class="wrap split">
+                <div class="side sticky">
+                    <h2>Skills</h2>
+                    <p>Mostly TypeScript on the web and Python on the desktop. I handle the whole path: interface, API, database, release and support.</p>
                 </div>
-
-                <!-- Flagship showcase -->
-                <div class="showcase" id="showcase"></div>
-
-                <!-- All projects -->
-                <div class="all-projects">
-                    <div class="all-head reveal">
-                        <h3 class="all-title">All projects <span class="count-badge" id="projectCount">0</span></h3>
-                        <div class="search-box">
-                            <i class="fas fa-magnifying-glass"></i>
-                            <input type="search" id="projectSearch" placeholder="Search projects or tech&hellip;" aria-label="Search projects">
-                        </div>
-                    </div>
-                    <div class="project-filters reveal" id="projectFilters" role="group" aria-label="Filter projects by category"></div>
-                    <div class="projects-grid" id="projectsGrid">
-                        <div class="loading-projects"><div class="spinner"></div><p>Loading projects&hellip;</p></div>
-                    </div>
-                    <div class="grid-actions">
-                        <button class="btn btn-ghost" id="loadMore" hidden>Show more projects <i class="fas fa-chevron-down"></i></button>
-                    </div>
-                </div>
+                <dl class="rows">
+                    <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, Tailwind CSS, Zustand, Framer Motion, Three.js, D3</dd></div>
+                    <div><dt>Backend and data</dt><dd>NestJS, Node.js, Express, Hono, Flask, Supabase, PostgreSQL, Firebase</dd></div>
+                    <div><dt>AI and ML</dt><dd>Tool-calling agents, MCP, RAG, QLoRA fine-tuning, llama.cpp, Whisper, PyTorch</dd></div>
+                    <div><dt>Mobile and desktop</dt><dd>React Native, Expo, Python with PySide6 / Qt, C# WinForms</dd></div>
+                    <div><dt>Delivery</dt><dd>GitHub Actions, Vercel, Render, Cloudflare Workers, Docker, Vitest, Playwright</dd></div>
+                </dl>
             </div>
         </section>
 
-        <!-- Skills -->
-        <section id="skills" class="section skills">
-            <div class="container">
-                <div class="section-header reveal">
-                    <span class="eyebrow">03 &mdash; Toolkit</span>
-                    <h2 class="section-title">Skills &amp; <span class="gradient-text">Expertise</span></h2>
+        <section id="experience" class="band mist">
+            <div class="wrap split">
+                <div class="side sticky">
+                    <h2>Experience and education</h2>
+                    <p>My own products, client work, research, and competitions alongside my degree.</p>
                 </div>
-                <div class="skills-grid">
-                    <div class="skill-card reveal">
-                        <div class="skill-head"><span class="card-icon"><i class="fas fa-laptop-code"></i></span><h3>Frontend</h3></div>
-                        <p>Fast, accessible interfaces with strong design systems.</p>
-                        <div class="chips">
-                            <span class="chip chip-strong">React 19</span><span class="chip chip-strong">Next.js 16</span><span class="chip chip-strong">TypeScript</span><span class="chip chip-strong">Tailwind CSS</span><span class="chip">Zustand</span><span class="chip">SWR</span><span class="chip">Framer Motion</span>
-                        </div>
-                    </div>
-                    <div class="skill-card reveal">
-                        <div class="skill-head"><span class="card-icon card-icon-green"><i class="fas fa-server"></i></span><h3>Backend &amp; Data</h3></div>
-                        <p>Secure APIs, auth, real-time data, and sensible schemas.</p>
-                        <div class="chips">
-                            <span class="chip chip-strong">NestJS</span><span class="chip chip-strong">Node / Express</span><span class="chip chip-strong">Supabase</span><span class="chip chip-strong">PostgreSQL</span><span class="chip">REST &amp; JWT</span><span class="chip">Firebase</span><span class="chip">Flask</span>
-                        </div>
-                    </div>
-                    <div class="skill-card reveal">
-                        <div class="skill-head"><span class="card-icon card-icon-pink"><i class="fas fa-mobile-screen-button"></i></span><h3>Mobile &amp; Desktop</h3></div>
-                        <p>Cross-platform apps that feel native on every device.</p>
-                        <div class="chips">
-                            <span class="chip chip-strong">React Native</span><span class="chip chip-strong">Expo</span><span class="chip chip-strong">Python + PySide6</span><span class="chip">React Native Skia</span><span class="chip">Reanimated</span><span class="chip">PyInstaller</span>
-                        </div>
-                    </div>
-                    <div class="skill-card reveal">
-                        <div class="skill-head"><span class="card-icon card-icon-amber"><i class="fas fa-brain"></i></span><h3>AI &amp; ML</h3></div>
-                        <p>Practical AI features, agent tooling, and classic ML.</p>
-                        <div class="chips">
-                            <span class="chip chip-strong">LLM integrations</span><span class="chip chip-strong">MCP servers</span><span class="chip">NLP</span><span class="chip">PyTorch</span><span class="chip">scikit-learn</span><span class="chip">Whisper STT</span>
-                        </div>
-                    </div>
-                    <div class="skill-card reveal">
-                        <div class="skill-head"><span class="card-icon card-icon-cyan"><i class="fas fa-gears"></i></span><h3>DevOps &amp; Tooling</h3></div>
-                        <p>Shipping and maintaining releases with CI, tests, and auto-update.</p>
-                        <div class="chips">
-                            <span class="chip chip-strong">Git &amp; GitHub</span><span class="chip chip-strong">GitHub Actions</span><span class="chip chip-strong">Vercel</span><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Jest / Vitest</span>
-                        </div>
-                    </div>
-                    <div class="skill-card reveal">
-                        <div class="skill-head"><span class="card-icon card-icon-violet"><i class="fas fa-microchip"></i></span><h3>Languages</h3></div>
-                        <p>Comfortable across the stack, from bots to browsers.</p>
-                        <div class="chips">
-                            <span class="chip chip-strong">TypeScript</span><span class="chip chip-strong">JavaScript</span><span class="chip chip-strong">Python</span><span class="chip">C++</span><span class="chip">C#</span><span class="chip">SQL</span><span class="chip">PHP</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience -->
-        <section id="experience" class="section experience">
-            <div class="container">
-                <div class="section-header reveal">
-                    <span class="eyebrow">04 &mdash; Journey</span>
-                    <h2 class="section-title">Experience &amp; <span class="gradient-text">Achievements</span></h2>
-                </div>
-                <ol class="timeline">
-                    <li class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-top"><h3>Founder &amp; Lead Engineer &middot; VibeFlow</h3><span class="timeline-date">2026 &ndash; Present</span></div>
-                            <p class="timeline-org">Software studio &middot; <a href="https://vibeflow.tech/" target="_blank" rel="noopener noreferrer">vibeflow.tech</a></p>
-                            <ul class="timeline-points">
-                                <li>Founded a studio building websites, e-commerce, SaaS and mobile apps for small businesses; lead engineer and client contact from scoping to support.</li>
-                                <li>Lead the developer team through a developer portal I built: assign developers to client requests and track tasks and time logs, while clients follow progress in their own portal.</li>
-                                <li>Built subscription licensing for client sites: Moto Hub, the first paying client, renews through bKash payments approved in the admin console.</li>
-                                <li>Built Friday, the company AI assistant: retrieval over company documents, role-based access and user-confirmed actions.</li>
-                            </ul>
-                            <div class="chips"><span class="chip">React</span><span class="chip">Supabase</span><span class="chip">Node.js</span><span class="chip">Vercel</span></div>
-                        </div>
-                    </li>
-                    <li class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-top"><h3>Creator &amp; Lead Developer &middot; AgentDeck</h3><span class="timeline-date">2026 &ndash; Present</span></div>
-                            <p class="timeline-org">Desktop workspace for AI coding agents</p>
-                            <ul class="timeline-points">
-                                <li>Designed and shipped a Python/PySide6 app that runs Claude, Codex, Copilot, Gemini and other agents side by side in real terminal panes.</li>
-                                <li>Built isolated git worktrees per agent, a review &amp; merge panel, GitHub/Jira/Notion/Drive plugins via MCP, and local voice-to-text.</li>
-                                <li>Built AgentDeck Brain, an in-app AI assistant with tool calling and MCP on Supabase Edge Functions, and AgentDeck CLI, its own terminal coding agent.</li>
-                                <li>Ship Windows, macOS and Linux builds with CI release pipelines and auto-update. AgentDeck is currently at v0.57.</li>
-                                <li>Built VibeTwin (private preview), an on-device advisor that suggests the next instruction for a coding agent: a Qwen3-4B model fine-tuned on my own workflow and run locally with llama.cpp.</li>
-                            </ul>
-                            <div class="chips"><span class="chip">Python</span><span class="chip">Qt / PySide6</span><span class="chip">MCP</span><span class="chip">CI/CD</span></div>
-                        </div>
-                    </li>
-                    <li class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-top"><h3>Full-Stack Developer &middot; Freelance &amp; Client Work</h3><span class="timeline-date">2023 &ndash; Present</span></div>
-                            <p class="timeline-org">E-commerce, SaaS &amp; business platforms</p>
-                            <ul class="timeline-points">
-                                <li>Built Dhaka Wholesale, a live e-commerce platform (Next.js 16 storefront + NestJS/Supabase API with admin dashboard).</li>
-                                <li>Built Moto Hub, a live motorcycle-parts store with fit-my-bike filters, bike-wash booking and a permissioned admin panel (Next.js 16 + Supabase with row-level security).</li>
-                                <li>Built PostPilot (multi-platform social publishing SaaS) and the VibeFlow web platform with client portal and admin tooling.</li>
-                                <li>Delivered landing sites, dashboards and booking systems for small businesses.</li>
-                            </ul>
-                            <div class="chips"><span class="chip">Next.js</span><span class="chip">NestJS</span><span class="chip">Supabase</span><span class="chip">Vercel</span></div>
-                        </div>
-                    </li>
-                    <li class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-top"><h3>Hackathon Competitor</h3><span class="timeline-date">2024 &ndash; 2026</span></div>
-                            <p class="timeline-org">SUST CSE Carnival 2026 &middot; IUT Hackathon &middot; NSU Tech Fest</p>
-                            <ul class="timeline-points">
-                                <li>QueueStorm Investigator: an AI/API SupportOps copilot for a digital-finance platform (SUST CSE Carnival 2026, Codex Community Hackathon).</li>
-                                <li>Office Energy Monitor: NestJS + Next.js system with anomaly detection and a Discord bot (IUT Hackathon).</li>
-                                <li>Reached the second round of NSU Tech Fest with a full-stack solution.</li>
-                            </ul>
-                            <div class="chips"><span class="chip">NestJS</span><span class="chip">AI pipelines</span><span class="chip">Rapid prototyping</span></div>
-                        </div>
-                    </li>
-                    <li class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-top"><h3>Robotics Competitor</h3><span class="timeline-date">2024 &ndash; 2025</span></div>
-                            <p class="timeline-org">National Robotics Championship (BUBT)</p>
-                            <ul class="timeline-points">
-                                <li>Built autonomous robots (line followers, soccer bots, drones) and competed at national level.</li>
-                            </ul>
-                            <div class="chips"><span class="chip">C++</span><span class="chip">Arduino</span><span class="chip">Embedded</span></div>
-                        </div>
-                    </li>
-                    <li class="timeline-item reveal">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-card">
-                            <div class="timeline-top"><h3>BSc in Computer Science &amp; Engineering</h3><span class="timeline-date">In progress</span></div>
-                            <p class="timeline-org">American International University-Bangladesh (AIUB)</p>
-                            <ul class="timeline-points">
-                                <li>Coursework spans mobile app development, advanced web technologies and software engineering. Final project: SOFOL, a farmer-credit fintech app.</li>
-                            </ul>
-                        </div>
-                    </li>
+                <ol class="jobs">
+                    <li><time>2026 to now</time><div><h3>Creator and lead developer<span>AgentDeck</span></h3><ul class="points"><li>Designed and built the app, now at v0.57 on Windows, macOS and Linux</li><li>Built Brain, its AI assistant, and a terminal coding agent of its own</li><li>Fine-tuned a Qwen3-4B model for VibeTwin and run it locally with llama.cpp</li><li>Set up automated builds, releases and in-app updates</li></ul></div></li>
+                    <li><time>2026 to now</time><div><h3>Founder and lead engineer<span>VibeFlow</span></h3><ul class="points"><li>Lead the developers and work with clients from scoping to support</li><li>Built the client, developer, marketing and admin portals</li><li>Built Friday, an assistant with document search, department-level access and user-confirmed actions</li></ul></div></li>
+                    <li><time>2023 to now</time><div><h3>Full-stack developer<span>Freelance and client work</span></h3><ul class="points"><li>Built Dhaka Wholesale, Phool Ghor and Moto Hub, a motorcycle parts store with bike-wash booking</li><li>Delivered landing sites, dashboards and booking systems for small businesses</li></ul></div></li>
+                    <li><time>2024 to 2026</time><div><h3>Hackathons and robotics<span>SUST CSE Carnival, IUT Hackathon, NSU Tech Fest, National Robotics Championship</span></h3><ul class="points"><li>AI support copilot for a digital finance platform</li><li>Office energy monitor with anomaly detection and a Discord bot</li><li>Line followers, soccer bots and drones at national level</li></ul></div></li>
+                    <li><time>In progress</time><div><h3>Research: HemaGraph<span>Blood disorder diagnosis from blood count data</span></h3><ul class="points"><li>Graph neural network that compares similar patients and explains its predictions</li><li>Labelled more than 100,000 blood count records with 28 clinical rules across 13 classes</li></ul></div></li>
+                    <li><time>Expected 2027</time><div><h3>BSc in Computer Science and Engineering<span>American International University-Bangladesh (AIUB)</span></h3><ul class="points"><li>Final project: SOFOL, a mobile app that helps farmers build a credit history and apply for loans</li><li>Coursework in mobile development, web technologies, software engineering and databases</li></ul></div></li>
                 </ol>
             </div>
         </section>
 
-        <!-- GitHub -->
-        <section id="stats" class="section github">
-            <div class="container">
-                <div class="section-header reveal">
-                    <span class="eyebrow">05 &mdash; Open source</span>
-                    <h2 class="section-title">GitHub <span class="gradient-text">Activity</span></h2>
+        <section id="contact" class="band contact ink">
+            <div class="wrap split">
+                <div class="side">
+                    <h2>Contact</h2>
+                    <p>Tell me about a project, a role or a question. I usually reply within a day.</p>
+                    <ul class="reach">
+                        <li><a href="mailto:atikrj8@gmail.com">atikrj8@gmail.com</a></li>
+                        <li><a href="tel:+8801302228993">+880 1302-228993</a></li>
+                        <li><a href="https://www.linkedin.com/in/atik-shahriar-257666191/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/atik806" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    </ul>
                 </div>
-                <div class="stats-grid">
-                    <div class="stat-box reveal"><i class="fas fa-book-bookmark"></i><h3 id="totalRepos" data-target="0">0</h3><p>Public repositories</p></div>
-                    <div class="stat-box reveal"><i class="fas fa-star"></i><h3 id="totalStars" data-target="0">0</h3><p>Total stars</p></div>
-                    <div class="stat-box reveal"><i class="fas fa-code"></i><h3 id="languages" data-target="0">0</h3><p>Languages used</p></div>
-                    <div class="stat-box reveal"><i class="fas fa-clock-rotate-left"></i><h3 id="lastPush">&mdash;</h3><p>Last push</p></div>
-                </div>
-                <a class="contrib-card reveal" href="https://github.com/atik806" target="_blank" rel="noopener noreferrer">
-                    <img src="https://ghchart.rshah.org/7c5cff/atik806" alt="Atik Shahriar's GitHub contribution chart" loading="lazy" onerror="this.closest('.contrib-card').remove()">
-                </a>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact" class="section contact">
-            <div class="container">
-                <div class="contact-wrap reveal">
-                    <div class="contact-info">
-                        <span class="eyebrow">06 &mdash; Contact</span>
-                        <h2 class="section-title">Let's build something <span class="gradient-text">great together.</span></h2>
-                        <p class="contact-subtitle">Have a project, a role, or an idea? I usually reply within a day.</p>
-                        <ul class="contact-list">
-                            <li><span class="card-icon"><i class="fas fa-envelope"></i></span><div><small>Email</small><a href="mailto:atikrj8@gmail.com">atikrj8@gmail.com</a></div></li>
-                            <li><span class="card-icon card-icon-green"><i class="fas fa-phone"></i></span><div><small>Phone</small><a href="tel:+8801302228993">+880 1302-228993</a></div></li>
-                            <li><span class="card-icon card-icon-pink"><i class="fab fa-linkedin-in"></i></span><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/atik-shahriar-257666191/" target="_blank" rel="noopener noreferrer">atik-shahriar</a></div></li>
-                            <li><span class="card-icon card-icon-cyan"><i class="fas fa-location-dot"></i></span><div><small>Location</small><span>Bashundhara R/A, Dhaka, Bangladesh</span></div></li>
-                        </ul>
-                    </div>
-
-                    <form id="contactForm" class="contact-form" novalidate>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <input type="text" id="name" placeholder=" " required autocomplete="name">
-                                <label for="name">Your name</label>
-                                <p class="error-msg">Please enter your name</p>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" id="email" placeholder=" " required autocomplete="email">
-                                <label for="email">Your email</label>
-                                <p class="error-msg">Please enter a valid email</p>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" placeholder=" " rows="6" required></textarea>
-                            <label for="message">Tell me about your project</label>
-                            <p class="error-msg">Please enter your message</p>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-lg btn-submit">
-                            <span class="btn-text">Send message <i class="fas fa-paper-plane"></i></span>
-                            <span class="btn-loading"><span class="spinner-sm"></span></span>
-                        </button>
-                    </form>
-                </div>
+                <form id="contactForm" novalidate>
+                    <div class="field"><label for="name">Your name</label><input type="text" id="name" required autocomplete="name"><p class="err">Enter your name.</p></div>
+                    <div class="field"><label for="email">Your email</label><input type="email" id="email" required autocomplete="email"><p class="err">Enter an email address like name@example.com.</p></div>
+                    <div class="field"><label for="message">Message</label><textarea id="message" rows="5" required></textarea><p class="err">Write a short message.</p></div>
+                    <button type="submit" class="btn btn-main">Send message</button>
+                    <p id="formNote" role="status"></p>
+                </form>
             </div>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="container footer-inner">
-            <a href="#hero" class="nav-brand"><span class="brand-mark">AS</span><span class="brand-name">Atik Shahriar</span></a>
-            <p>&copy; <span id="year">2026</span> Atik Shahriar &middot; Built with HTML, CSS, JavaScript &amp; Flask.</p>
-            <div class="footer-links">
-                <a href="https://github.com/atik806" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/atik-shahriar-257666191/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="mailto:atikrj8@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
+    <footer>
+        <div class="wrap">
+            <span>© <span id="year">2026</span> Atik Shahriar, Dhaka, Bangladesh</span>
+            <nav aria-label="Footer"><a href="https://github.com/atik806" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/atik-shahriar-257666191/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="#home">Back to top</a></nav>
         </div>
     </footer>
 
-    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
-
-    <div class="toast" id="toast" role="status" aria-live="polite">
-        <i class="fas fa-circle-check"></i>
-        <span id="toastMessage">Message sent successfully!</span>
-    </div>
-
-    <script src="script.js"></script>
+    <script src="script.js?v=20261225c"></script>
 </body>
 
 </html>
